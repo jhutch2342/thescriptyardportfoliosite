@@ -10,6 +10,9 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+    server: {
+      port: 2000
+    },
   resolve: {
     alias: {
       // Alias @ to the src directory
